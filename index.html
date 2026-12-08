@@ -1,878 +1,1379 @@
-
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Monij's Portfolio</title>
-    <!-- ===== CSS Files ===== -->
-     <style>
-        /* Modal Styles */
-.modal {
-    display: none;
-    position: fixed;
-    z-index: 1000;
-    left: 0;
-    top: 0;
-    width: 100%;
-    height: 100%;
-    background-color: rgba(0, 0, 0, 0.9);
-    justify-content: center;
-    align-items: center;
-}
 
-.modal-content {
-    max-width: 90%;
-    max-height: 90%;
-}
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Monij Bhatti | PHP &amp; WordPress Developer</title>
+  <meta name="description"
+    content="Portfolio & Resume of Monij Bhatti - PHP & WordPress Developer and MCA Post-Graduate with 1.5+ years of experience at Repute Infosystem, Rajkot." />
+  <meta name="keywords"
+    content="Monij Bhatti, Portfolio, Resume, PHP Developer, WordPress Developer, BookingPress, ARForms, MCA" />
+  <meta name="author" content="Monij Bhatti" />
 
-.modal-close {
-    position: absolute;
-    top: 10px;
-    right: 20px;
-    font-size: 30px;
-    color: white;
-    cursor: pointer;
-}
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap"
+    rel="stylesheet" />
 
-/* Portfolio Item Styles */
-.course-name {
-    font-weight: bold;
-    color: #FFD700;
-}
+  <!-- Font Awesome 6.5.1 CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
 
-.course-duration {
-    font-style: italic;
-    color: #A9A9A9;
-}
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
 
-     </style>
-    <link rel="stylesheet" href="css/style.css" />
-    <link rel="stylesheet" href="css/skins/color-1.css" />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" />
-    <!-- ====== Style Switcher ====== -->
-    <link
-      rel="stylesheet"
-      href="css/skins/color-1.css"
-      class="alternate-style"
-      title="color-1"
-      disabled />
-    <link
-      rel="stylesheet"
-      href="css/skins/color-2.css"
-      class="alternate-style"
-      title="color-2"
-      disabled />
-    <link
-      rel="stylesheet"
-      href="css/skins/color-3.css"
-      class="alternate-style"
-      title="color-3"
-      disabled />
-    <link
-      rel="stylesheet"
-      href="css/skins/color-4.css"
-      class="alternate-style"
-      title="color-4"
-      disabled />
-    <link
-      rel="stylesheet"
-      href="css/skins/color-5.css"
-      class="alternate-style"
-      title="color-5"
-      disabled />
-    <link rel="stylesheet" href="css/style-switcher.css" />
-  </head>
-  <body class="dark">
-    <!-- ===== Main Container Start ===== -->
-    <div class="main-container">
-      <!-- ===== Aside Start ===== -->
-      <div class="aside">
+<body>
+  <!-- ===== Ambient Background Glow ===== -->
+  <div class="ambient-glow" aria-hidden="true">
+    <div class="glow-orb glow-1"></div>
+    <div class="glow-orb glow-2"></div>
+    <div class="glow-orb glow-3"></div>
+  </div>
+
+  <!-- ===== Mobile Top Header (Quick Brand & 1-Tap Resume Access) ===== -->
+  <header class="mobile-topbar" aria-label="Mobile Header">
+    <a href="#home" data-navigate="#home" class="mobile-brand">
+      <div class="logo-badge mobile-logo-badge">M</div>
+      <div class="mobile-brand-text">
+        <span class="mobile-brand-name">Monij Bhatti</span>
+        <span class="mobile-brand-role">PHP &amp; WordPress Dev</span>
+      </div>
+    </a>
+    <button class="btn btn-primary btn-sm btn-open-resume mobile-cv-btn" aria-label="Read and Print Resume">
+      <i class="fa-solid fa-file-lines"></i>
+      <span>Read CV</span>
+    </button>
+  </header>
+
+  <!-- ===== Mobile Bottom Tab Bar (Thumb-Friendly Navigation) ===== -->
+  <nav class="mobile-bottom-nav" aria-label="Mobile Navigation">
+    <a href="#home" class="mobile-bottom-nav-link active">
+      <i class="fa-solid fa-house"></i>
+      <span>Home</span>
+    </a>
+    <a href="#about" class="mobile-bottom-nav-link">
+      <i class="fa-solid fa-user-astronaut"></i>
+      <span>About</span>
+    </a>
+    <a href="#Experience" class="mobile-bottom-nav-link">
+      <i class="fa-solid fa-layer-group"></i>
+      <span>Experience</span>
+    </a>
+    <a href="#portfolio" class="mobile-bottom-nav-link">
+      <i class="fa-solid fa-certificate"></i>
+      <span>Certs</span>
+    </a>
+    <a href="#contact" class="mobile-bottom-nav-link">
+      <i class="fa-solid fa-paper-plane"></i>
+      <span>Contact</span>
+    </a>
+  </nav>
+
+  <!-- ===== Mobile Navigation Toggle (Desktop fallback) ===== -->
+  <button class="nav-toggler" aria-label="Toggle Navigation Menu">
+    <span></span>
+  </button>
+
+  <!-- ===== Main Container ===== -->
+  <div class="main-container">
+    <!-- ===== Modern Sidebar ===== -->
+    <aside class="aside">
+      <div class="aside-top">
         <div class="logo">
-          <a href="#"><span>M</span>onij Bhatti</a>
+          <a href="#home" data-navigate="#home">
+            <div class="logo-badge">M</div>
+            <div class="logo-text">
+              <span class="logo-title">Monij Bhatti</span>
+              <span class="logo-subtitle">PHP &amp; WordPress Dev</span>
+            </div>
+          </a>
         </div>
-        <div class="nav-toggler">
-          <span></span>
-        </div>
+
+        <!-- Navigation Links -->
         <ul class="nav">
           <li>
-            <a href="#home" class="active"><i class="fa fa-home"></i> Home</a>
+            <a href="#home" class="active">
+              <i class="fa-solid fa-house"></i>
+              <span>Home</span>
+            </a>
           </li>
           <li>
-            <a href="#about"><i class="fa fa-user"></i> About</a>
+            <a href="#about">
+              <i class="fa-solid fa-user-astronaut"></i>
+              <span>About & Resume</span>
+            </a>
           </li>
           <li>
-            <a href="#services"><i class="fa fa-list"></i>Services</a>
+            <a href="#Experience">
+              <i class="fa-solid fa-layer-group"></i>
+              <span>Experience</span>
+            </a>
           </li>
           <li>
-            <a href="#portfolio"><i class="fa fa-briefcase"></i>My Certificates</a>
+            <a href="#portfolio">
+              <i class="fa-solid fa-certificate"></i>
+              <span>Certifications</span>
+            </a>
           </li>
           <li>
-            <a href="#contact"><i class="fa fa-comments"></i>Contact</a>
+            <a href="#contact">
+              <i class="fa-solid fa-paper-plane"></i>
+              <span>Contact</span>
+            </a>
           </li>
         </ul>
       </div>
-      <!-- ===== Aside End ===== -->
-      <!-- ===== Main Content Start ===== -->
-      <div class="main-content">
-        <!-- ===== Home Section Start ===== -->
-        <section class="home active section" id="home">
-          <div class="container">
-            <div class="row">
-              <div class="home-info padd-15">
-                <h3 class="hello">
-                  Hi, I am <span class="name">  Monij Bhatti.</span>
-                </h3>
-                <h3 class="my-profession">
-                  I' m a <span class="typing">Web Developer | DevOps | </span>
-                </h3>
-                <p style="text-align: justify;">
-                    I am a recent graduate with a Master of Computer Applications (MCA) degree, bringing a solid foundation in software design and development, along with a range of creative and technical skills. My expertise spans software development, graphic design, and video editing, with a deep interest in blending technical knowledge with innovative design to create impactful digital experiences.<br/><br/> I am dedicated to staying updated with the latest trends and technologies in the field, which drives me to continuously expand my skill set and deliver high-quality work. As I embark on my professional journey, I am eager to apply my knowledge, learn from industry professionals, and contribute meaningfully to dynamic and forward-thinking teams
+
+      <!-- Sidebar Footer -->
+      <div class="aside-footer">
+        <div class="status-pill">
+          <span class="status-dot"></span>
+          <span>Open For work</span>
+        </div>
+
+        <button class="btn btn-primary btn-sm btn-open-resume" style="width: 100%;">
+          <i class="fa-solid fa-file-lines"></i>
+          <span>View & Print CV</span>
+        </button>
+
+        <div class="aside-socials">
+          <a href="https://www.linkedin.com/in/bhatti-monij-4896a1252/" target="_blank" rel="noopener noreferrer"
+            title="LinkedIn">
+            <i class="fa-brands fa-linkedin-in"></i>
+          </a>
+          <a href="mailto:monijbhatti555@gmail.com" title="Email Monij">
+            <i class="fa-solid fa-envelope"></i>
+          </a>
+          <a href="tel:+919265215405" title="Call Monij">
+            <i class="fa-solid fa-phone"></i>
+          </a>
+        </div>
+      </div>
+    </aside>
+
+    <!-- ===== Main Content Area ===== -->
+    <main class="main-content">
+      <!-- ===================================================================
+             1. HOME / HERO SECTION
+             =================================================================== -->
+      <section class="section active" id="home">
+        <div class="content-container">
+          <div class="hero-wrapper">
+            <div class="hero-content">
+              <div class="hero-status">
+                <span class="dot"></span>
+                <span>PHP &amp; WordPress Developer &bull; 1.5+ Years Exp at Repute Infosystem</span>
+              </div>
+
+              <h1 class="hero-title">
+                Hi, I am <br />
+                <span class="gradient-text">Monij Bhatti.</span>
+              </h1>
+
+              <p class="hero-bio">
+                <strong>PHP &amp; WordPress Developer</strong> with <strong>1.5+ years of experience</strong> at Repute
+                Infosystems, Rajkot. Specialized in developing, customizing, and running <strong>QA testing</strong> for
+                plugins like <strong>BookingPress</strong>, <strong>ARForms</strong>, and their multiple add-ons.
+              </p>
+
+              <div class="hero-actions">
+                <button class="btn btn-primary btn-open-resume">
+                  <i class="fa-solid fa-file-arrow-down"></i>
+                  <span>View & Download CV</span>
+                </button>
+                <a href="#Experience" data-navigate="#Experience" class="btn btn-secondary">
+                  <i class="fa-solid fa-layer-group"></i>
+                  <span>Experience</span>
+                </a>
+              </div>
+
+              <!-- Hero Metrics Stats -->
+              <div class="hero-stats-row">
+                <div class="hero-stat-item">
+                  <div class="stat-number">1.5<span>+</span></div>
+                  <div class="stat-label">Years at Repute Infosystem</div>
+                </div>
+                <div class="hero-stat-item">
+                  <div class="stat-number stat-number-text">BookingPress <span>&amp;</span> ARForms</div>
+                  <div class="stat-label">WordPress Plugin Development</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Hero Visual Avatar -->
+            <div class="hero-visual">
+              <div class="hero-image-card">
+
+                <div class="hero-image-inner">
+                  <img src="./images/hero.png" alt="Monij Bhatti - PHP & WordPress Developer" />
+                </div>
+
+                <!-- Floating Badge 2 -->
+                <div class="floating-badge badge-bottom-right">
+                  <div class="badge-icon" style="color: #21759b; background: rgba(33, 117, 155, 0.15);">
+                    <i class="fa-brands fa-wordpress"></i>
+                  </div>
+                  <div class="badge-info">
+                    <span class="badge-value">PHP &amp; WordPress Dev</span>
+                    <span class="badge-desc">Repute Infosystem (1.5+ Yrs)</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================================================================
+             2. ABOUT & EDUCATION SECTION
+             =================================================================== -->
+      <section class="section" id="about">
+        <div class="content-container">
+          <div class="section-header">
+            <span class="section-tag"><i class="fa-solid fa-user-tie"></i> Professional Profile</span>
+            <h2 class="section-title">About &amp; Education</h2>
+            <p class="section-desc">
+              Learn more about my background, educational milestones, and journey in PHP &amp; WordPress development.
+            </p>
+          </div>
+
+          <!-- Intro & Personal Info Grid -->
+          <div class="about-grid">
+            <div class="glass-card about-intro-card">
+              <h3>Building Reliable Web &amp; WordPress Solutions</h3>
+              <p>
+                I'm <strong>Monij Bhatti</strong>, a dedicated <strong>PHP &amp; WordPress Developer</strong> and MCA
+                post-graduate with <strong>1.5+ years of hands-on experience at Repute Infosystem, Rajkot</strong>.
+                During my tenure, I actively worked on feature development, maintenance, and integrations for commercial
+                WordPress plugins including <strong>BookingPress</strong> (Appointment Booking System) and
+                <strong>ARForms</strong> (Advanced Form Builder).
+              </p>
+              <p>
+                My work centers on WordPress plugin development, Core PHP (OOP), MySQL database operations, custom hooks
+                &amp; filters, AJAX/REST API integrations, and responsive front-end development using HTML5, CSS3,
+                JavaScript, jQuery, and Bootstrap.
+              </p>
+              <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: auto; padding-top: 10px;">
+                <button class="btn btn-primary btn-open-resume">
+                  <i class="fa-solid fa-print"></i>
+                  <span>Printable CV Sheet</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Quick Info Grid -->
+            <div class="glass-card">
+              <h3 style="font-size: 20px; margin-bottom: 20px;">Quick Profile Details</h3>
+              <div class="details-list">
+                <div class="detail-item">
+                  <span class="detail-label"><i class="fa-solid fa-briefcase"></i> Primary Role</span>
+                  <span class="detail-val" style="color: var(--accent-indigo); font-weight: 600;">PHP &amp; WordPress
+                    Developer</span>
+                </div>
+                <div class="detail-item">
+                  <span class="detail-label"><i class="fa-solid fa-building"></i> Current Company</span>
+                  <span class="detail-val">Repute Infosystem, Rajkot</span>
+                </div>
+                <div class="detail-item">
+                  <span class="detail-label"><i class="fa-solid fa-business-time"></i> Experience</span>
+                  <span class="detail-val">1.5+ Years</span>
+                </div>
+                <div class="detail-item">
+                  <span class="detail-label"><i class="fa-solid fa-user-graduate"></i> Degree</span>
+                  <span class="detail-val">MCA (Post-Graduate 2025)</span>
+                </div>
+                <div class="detail-item">
+                  <span class="detail-label"><i class="fa-solid fa-location-dot"></i> City / Country</span>
+                  <span class="detail-val">Rajkot, Gujarat, India</span>
+                </div>
+                <div class="detail-item">
+                  <span class="detail-label"><i class="fa-solid fa-envelope"></i> Email</span>
+                  <span class="detail-val"><a href="mailto:monijbhatti555@gmail.com">monijbhatti555@gmail.com</a></span>
+                </div>
+                <div class="detail-item">
+                  <span class="detail-label"><i class="fa-solid fa-phone"></i> Phone</span>
+                  <span class="detail-val"><a href="tel:+919265215405">+91 92652 15405</a></span>
+                </div>
+                <div class="detail-item">
+                  <span class="detail-label"><i class="fa-solid fa-handshake"></i> Availability</span>
+                  <span class="detail-val" style="color: var(--accent-emerald);">Open for Work</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Education Timeline -->
+          <div class="resume-section-wrapper">
+            <div class="exp-subsection-header">
+              <div class="exp-subsection-title">
+                <i class="fa-solid fa-graduation-cap"></i>
+                <h3>Education</h3>
+              </div>
+              <span class="exp-subsection-badge">Academic Milestones</span>
+            </div>
+
+            <div class="timeline">
+              <!-- Education Item 1 -->
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="glass-card timeline-card">
+                  <div class="timeline-header">
+                    <div>
+                      <h4 class="timeline-title">Master of Computer Applications (MCA)</h4>
+                      <div class="timeline-org">Atmiya University, Rajkot, Gujarat</div>
+                    </div>
+                    <span class="timeline-date"><i class="fa-regular fa-calendar"></i> 2023 &ndash; 2025</span>
+                  </div>
+                  <p class="timeline-desc">
+                    Post-graduate degree in software engineering, algorithms, database management,
+                    cloud computing fundamentals, and application development.
+                  </p>
+                  <div class="timeline-tags">
+                    <span>Data Structures</span>
+                    <span>Database Systems</span>
+                    <span>Web Development</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Education Item 2 -->
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="glass-card timeline-card">
+                  <div class="timeline-header">
+                    <div>
+                      <h4 class="timeline-title">Bachelor of Computer Applications (BCA)</h4>
+                      <div class="timeline-org">Saurashtra University, Rajkot, Gujarat</div>
+                    </div>
+                    <span class="timeline-date"><i class="fa-regular fa-calendar"></i> 2020 &ndash; 2023</span>
+                  </div>
+                  <p class="timeline-desc">
+                    Built a solid theoretical and practical foundation in computer science.
+                  </p>
+                  <div class="timeline-tags">
+                    <span>Core Programming</span>
+                    <span>DBMS</span>
+                    <span>Web Development</span>
+                    <span>OOP Principles</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Education Item 3 -->
+              <!--    <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="glass-card timeline-card">
+                  <div class="timeline-header">
+                    <div>
+                      <h4 class="timeline-title">Higher Secondary Certificate (HSC - 12th Grade Science)</h4>
+                      <div class="timeline-org">MB Ajmera High School &bull; GSEB Board</div>
+                    </div>
+                    <span class="timeline-date"><i class="fa-regular fa-calendar"></i> 2019 &ndash; 2020</span>
+                  </div>
+                  <p class="timeline-desc">
+                    Completed Higher Secondary education in the Science stream with focus on mathematics and analytical
+                    problem-solving.
+                  </p>
+                </div>
+              </div> -->
+
+              <!-- Education Item 4 -->
+              <!--     <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="glass-card timeline-card">
+                  <div class="timeline-header">
+                    <div>
+                      <h4 class="timeline-title">Secondary School Certificate (SSC - 10th Grade)</h4>
+                      <div class="timeline-org">MB Ajmera High School, Vinchhiya &bull; GSEB Board</div>
+                    </div>
+                    <span class="timeline-date"><i class="fa-regular fa-calendar"></i> 2017 &ndash; 2018</span>
+                  </div>
+                  <p class="timeline-desc">
+                    Completed foundational secondary education under the GSEB board.
+                  </p>
+                </div>
+              </div> -->
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================================================================
+             3. EXPERIENCE & EXPERTISE SECTION
+             =================================================================== -->
+      <section class="section" id="Experience">
+        <div class="content-container">
+          <div class="section-header">
+            <span class="section-tag"><i class="fa-solid fa-briefcase"></i> Career &amp; Capabilities</span>
+            <h2 class="section-title">Experience &amp; Expertise</h2>
+            <p class="section-desc">
+              My professional work experience and technical skills in PHP and WordPress development.
+            </p>
+          </div>
+
+          <!-- Quick Section Filter -->
+          <div class="exp-filter-bar" role="tablist" aria-label="Filter Experience and Skills">
+            <button class="exp-filter-btn active" data-exp-filter="all">
+              <i class="fa-solid fa-layer-group"></i>
+              <span>All Overview</span>
+            </button>
+            <button class="exp-filter-btn" data-exp-filter="work">
+              <i class="fa-solid fa-briefcase"></i>
+              <span>Work Experience (3)</span>
+            </button>
+            <button class="exp-filter-btn" data-exp-filter="skills">
+              <i class="fa-solid fa-code"></i>
+              <span>Technical Skills (4)</span>
+            </button>
+          </div>
+
+          <!-- Block 1: Work Experience -->
+          <div class="exp-block" data-exp-block="work">
+            <div class="exp-subsection-header">
+              <div class="exp-subsection-title">
+                <i class="fa-solid fa-briefcase"></i>
+                <h3>Work Experience</h3>
+              </div>
+              <span class="exp-subsection-badge">1.5+ Years Professional</span>
+            </div>
+
+            <div class="timeline">
+              <!-- Experience Item 1: Repute Infosystem -->
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="glass-card timeline-card">
+                  <div class="timeline-header">
+                    <div>
+                      <h4 class="timeline-title">PHP &amp; WordPress Developer</h4>
+                      <div class="timeline-org">Repute Infosystem, Rajkot, Gujarat</div>
+                    </div>
+                    <span class="timeline-date"><i class="fa-regular fa-calendar"></i> 1.5+ Years &bull; Present</span>
+                  </div>
+                  <p class="timeline-desc">
+                    Actively contributed to feature development, enhancements, and maintenance of commercial WordPress
+                    plugins: <strong>BookingPress</strong> (Appointment &amp; Booking Management Plugin) and
+                    <strong>ARForms</strong> (Advanced WordPress Form Builder Plugin). Worked on appointment scheduling
+                    workflows, dynamic form fields, conditional logic, multi-step forms, payment gateway integrations,
+                    custom WordPress hooks &amp; filters, AJAX handlers, and MySQL database operations.
+                  </p>
+                  <div class="timeline-tags">
+                    <span
+                      style="border-color: var(--accent-indigo); color: var(--accent-indigo); font-weight: 600;">BookingPress</span>
+                    <span
+                      style="border-color: var(--accent-emerald); color: var(--accent-emerald); font-weight: 600;">ARForms</span>
+                    <span>WordPress Plugin Dev</span>
+                    <span>Core PHP</span>
+                    <span>MySQL</span>
+                    <span>Hooks &amp; Filters</span>
+                    <span>Payment Gateways</span>
+                    <span>REST APIs</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Experience Item 2: Freelance -->
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="glass-card timeline-card">
+                  <div class="timeline-header">
+                    <div>
+                      <h4 class="timeline-title">Freelance Web Developer</h4>
+                      <div class="timeline-org">Independent Clients</div>
+                    </div>
+                    <span class="timeline-date"><i class="fa-regular fa-calendar"></i> 2022</span>
+                  </div>
+                  <p class="timeline-desc">
+                    Built responsive websites and custom web pages using WordPress, Core PHP, HTML5, CSS3, Bootstrap,
+                    JavaScript, jQuery, and MySQL tailored to client requirements.
+                  </p>
+                  <div class="timeline-tags">
+                    <span>WordPress</span>
+                    <span>Core PHP</span>
+                    <span>HTML5 / CSS3</span>
+                    <span>JavaScript / jQuery</span>
+                    <span>MySQL</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Experience Item 3: Shantiniketan School -->
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="glass-card timeline-card">
+                  <div class="timeline-header">
+                    <div>
+                      <h4 class="timeline-title">Computer Operator &amp; IT Instructor</h4>
+                      <div class="timeline-org">Shantiniketan School</div>
+                    </div>
+                    <span class="timeline-date"><i class="fa-regular fa-calendar"></i> 2022 &ndash; 2023 (1 Year)</span>
+                  </div>
+                  <p class="timeline-desc">
+                    Managed institutional IT operations, student lab computing infrastructure, administrative data
+                    records, and provided foundational programming and digital literacy guidance to students.
+                  </p>
+                  <div class="timeline-tags">
+                    <span>System Operations</span>
+                    <span>Lab Management</span>
+                    <span>Teaching &amp; Mentorship</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Block 2: Technical Skills -->
+          <div class="exp-block" data-exp-block="skills">
+            <div class="exp-subsection-header">
+              <div class="exp-subsection-title">
+                <i class="fa-solid fa-code"></i>
+                <h3>Technical Skills</h3>
+              </div>
+              <span class="exp-subsection-badge">Core Stack &amp; Tools</span>
+            </div>
+
+            <div class="skills-grid">
+              <!-- Skill Category 1: WordPress & Plugins -->
+              <div class="glass-card skill-category-card">
+                <div class="skill-category-header">
+                  <div class="skill-cat-icon" style="color: #21759b;">
+                    <i class="fa-brands fa-wordpress"></i>
+                  </div>
+                  <div>
+                    <h4 class="skill-cat-title">WordPress &amp; Plugin Development</h4>
+                    <span class="skill-cat-sub">Commercial plugin engineering &amp; WP architecture</span>
+                  </div>
+                </div>
+                <div class="skill-chips">
+                  <span class="skill-chip">BookingPress</span>
+                  <span class="skill-chip">ARForms</span>
+                  <span class="skill-chip">Custom Plugin Dev</span>
+                </div>
+              </div>
+
+              <!-- Skill Category 2: Core PHP & Databases -->
+              <div class="glass-card skill-category-card">
+                <div class="skill-category-header">
+                  <div class="skill-cat-icon" style="color: #777bb4;">
+                    <i class="fa-brands fa-php"></i>
+                  </div>
+                  <div>
+                    <h4 class="skill-cat-title">PHP &amp; Database Engineering</h4>
+                    <span class="skill-cat-sub">Server-side logic, APIs &amp; relational data</span>
+                  </div>
+                </div>
+                <div class="skill-chips">
+                  <span class="skill-chip">Core PHP (OOP)</span>
+                  <span class="skill-chip">MySQL</span>
+                  <span class="skill-chip">AJAX / JSON</span>
+                  <span class="skill-chip">RESTful APIs</span>
+                </div>
+              </div>
+
+              <!-- Skill Category 3: Frontend Web Technologies -->
+              <div class="glass-card skill-category-card">
+                <div class="skill-category-header">
+                  <div class="skill-cat-icon" style="color: #f7df1e;">
+                    <i class="fa-solid fa-laptop-code"></i>
+                  </div>
+                  <div>
+                    <h4 class="skill-cat-title">Frontend Web Technologies</h4>
+                    <span class="skill-cat-sub">Clean, responsive interfaces &amp; interactive UI</span>
+                  </div>
+                </div>
+                <div class="skill-chips">
+                  <span class="skill-chip">HTML5</span>
+                  <span class="skill-chip">CSS3</span>
+                  <span class="skill-chip">JavaScript</span>
+                  <span class="skill-chip">jQuery</span>
+                  <span class="skill-chip">Bootstrap</span>
+                  <span class="skill-chip">Responsive Design</span>
+                </div>
+              </div>
+
+              <!-- Skill Category 4: AI Development & Workflow Tools -->
+              <div class="glass-card skill-category-card">
+                <div class="skill-category-header">
+                  <div class="skill-cat-icon" style="color: var(--accent-emerald);">
+                    <i class="fa-solid fa-wand-magic-sparkles"></i>
+                  </div>
+                  <div>
+                    <h4 class="skill-cat-title">AI Development &amp; Tools</h4>
+                    <span class="skill-cat-sub">Agentic AI usage, AI-assisted coding, version control &amp;
+                      hosting</span>
+                  </div>
+                </div>
+                <div class="skill-chips">
+                  <span class="skill-chip">AI-Assisted Development</span>
+                  <span class="skill-chip">Prompt Engineering</span>
+                  <span class="skill-chip">Git &amp; GitHub</span>
+                  <span class="skill-chip">cPanel &amp; Hosting</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================================================================
+             4. PORTFOLIO / CERTIFICATES & ACHIEVEMENTS SECTION
+             =================================================================== -->
+      <section class="section" id="portfolio">
+        <div class="content-container">
+          <div class="section-header">
+            <span class="section-tag"><i class="fa-solid fa-award"></i> Verified Accreditations</span>
+            <h2 class="section-title">Certifications & Achievements</h2>
+            <p class="section-desc">
+              Continuous learning is at the heart of my craft. Browse my completed technical courses, hackathon
+              achievements, and industry webinars.
+            </p>
+          </div>
+
+          <!-- Filter Bar -->
+          <div class="portfolio-filter-bar">
+            <button class="filter-btn active" data-filter="all">All Credentials (19)</button>
+            <button class="filter-btn" data-filter="course">Professional Courses (9)</button>
+            <button class="filter-btn" data-filter="achievement">Achievements & Hackathons (3)</button>
+            <button class="filter-btn" data-filter="webinar">Industry Webinars (7)</button>
+          </div>
+
+          <!-- Portfolio Grid -->
+          <div class="portfolio-grid">
+            <!-- COURSES (9) -->
+            <div class="glass-card portfolio-card" data-category="course" onclick="openLightbox(this)">
+              <div class="portfolio-thumb">
+                <img src="./images/courses/MERN Stack Fundamentals-1.png" alt="MERN Stack Fundamentals" />
+                <div class="portfolio-overlay">
+                  <div class="overlay-btn"><i class="fa-solid fa-expand"></i></div>
+                </div>
+              </div>
+              <div class="portfolio-body">
+                <span class="portfolio-category-tag">Course Accreditation</span>
+                <h4 class="portfolio-item-title">MERN Stack Fundamentals</h4>
+                <div class="portfolio-meta">
+                  <span><i class="fa-regular fa-clock"></i> 3 Months</span>
+                  <span class="badge">Verified</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="glass-card portfolio-card" data-category="course" onclick="openLightbox(this)">
+              <div class="portfolio-thumb">
+                <img src="./images/courses/Data Structure & Algorithms in Java for Intermediate Level-1.png"
+                  alt="Data Structure & Algorithms in Java" />
+                <div class="portfolio-overlay">
+                  <div class="overlay-btn"><i class="fa-solid fa-expand"></i></div>
+                </div>
+              </div>
+              <div class="portfolio-body">
+                <span class="portfolio-category-tag">Course Accreditation</span>
+                <h4 class="portfolio-item-title">Data Structures & Algorithms in Java</h4>
+                <div class="portfolio-meta">
+                  <span><i class="fa-regular fa-clock"></i> 3 Months</span>
+                  <span class="badge">Intermediate</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="glass-card portfolio-card" data-category="course" onclick="openLightbox(this)">
+              <div class="portfolio-thumb">
+                <img src="./images/courses/Cyber Security Threats-1.png" alt="Cyber Security Threats" />
+                <div class="portfolio-overlay">
+                  <div class="overlay-btn"><i class="fa-solid fa-expand"></i></div>
+                </div>
+              </div>
+              <div class="portfolio-body">
+                <span class="portfolio-category-tag">Course Accreditation</span>
+                <h4 class="portfolio-item-title">Cyber Security Threats</h4>
+                <div class="portfolio-meta">
+                  <span><i class="fa-regular fa-clock"></i> 3 Months</span>
+                  <span class="badge">Security</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="glass-card portfolio-card" data-category="course" onclick="openLightbox(this)">
+              <div class="portfolio-thumb">
+                <img src="./images/courses/ChatGPT for Coders-1.png" alt="ChatGPT for Coders" />
+                <div class="portfolio-overlay">
+                  <div class="overlay-btn"><i class="fa-solid fa-expand"></i></div>
+                </div>
+              </div>
+              <div class="portfolio-body">
+                <span class="portfolio-category-tag">Course Accreditation</span>
+                <h4 class="portfolio-item-title">ChatGPT & AI for Coders</h4>
+                <div class="portfolio-meta">
+                  <span><i class="fa-regular fa-clock"></i> 3 Months</span>
+                  <span class="badge">AI Tech</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="glass-card portfolio-card" data-category="course" onclick="openLightbox(this)">
+              <div class="portfolio-thumb">
+                <img src="./images/courses/Angular7 for Advanced Level-1.png" alt="Angular7 for Advanced Level" />
+                <div class="portfolio-overlay">
+                  <div class="overlay-btn"><i class="fa-solid fa-expand"></i></div>
+                </div>
+              </div>
+              <div class="portfolio-body">
+                <span class="portfolio-category-tag">Course Accreditation</span>
+                <h4 class="portfolio-item-title">Angular for Advanced Level</h4>
+                <div class="portfolio-meta">
+                  <span><i class="fa-regular fa-clock"></i> 3 Months</span>
+                  <span class="badge">Advanced</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="glass-card portfolio-card" data-category="course" onclick="openLightbox(this)">
+              <div class="portfolio-thumb">
+                <img src="./images/courses/Network Security-1.png" alt="Network Security" />
+                <div class="portfolio-overlay">
+                  <div class="overlay-btn"><i class="fa-solid fa-expand"></i></div>
+                </div>
+              </div>
+              <div class="portfolio-body">
+                <span class="portfolio-category-tag">Course Accreditation</span>
+                <h4 class="portfolio-item-title">Network Security Principles</h4>
+                <div class="portfolio-meta">
+                  <span><i class="fa-regular fa-clock"></i> 3 Months</span>
+                  <span class="badge">Security</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="glass-card portfolio-card" data-category="course" onclick="openLightbox(this)">
+              <div class="portfolio-thumb">
+                <img src="./images/courses/PHP for Beginners-1.png" alt="PHP for Beginners" />
+                <div class="portfolio-overlay">
+                  <div class="overlay-btn"><i class="fa-solid fa-expand"></i></div>
+                </div>
+              </div>
+              <div class="portfolio-body">
+                <span class="portfolio-category-tag">Course Accreditation</span>
+                <h4 class="portfolio-item-title">PHP & Web Programming</h4>
+                <div class="portfolio-meta">
+                  <span><i class="fa-regular fa-clock"></i> 3 Months</span>
+                  <span class="badge">Backend</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="glass-card portfolio-card" data-category="course" onclick="openLightbox(this)">
+              <div class="portfolio-thumb">
+                <img src="./images/courses/Python for Data Science-1.png" alt="Python for Data Science" />
+                <div class="portfolio-overlay">
+                  <div class="overlay-btn"><i class="fa-solid fa-expand"></i></div>
+                </div>
+              </div>
+              <div class="portfolio-body">
+                <span class="portfolio-category-tag">Course Accreditation</span>
+                <h4 class="portfolio-item-title">Python for Data Science</h4>
+                <div class="portfolio-meta">
+                  <span><i class="fa-regular fa-clock"></i> 3 Months</span>
+                  <span class="badge">Python</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="glass-card portfolio-card" data-category="course" onclick="openLightbox(this)">
+              <div class="portfolio-thumb">
+                <img src="./images/courses/R Programming in Hindi-1.png" alt="R Programming" />
+                <div class="portfolio-overlay">
+                  <div class="overlay-btn"><i class="fa-solid fa-expand"></i></div>
+                </div>
+              </div>
+              <div class="portfolio-body">
+                <span class="portfolio-category-tag">Course Accreditation</span>
+                <h4 class="portfolio-item-title">R Programming for Analytics</h4>
+                <div class="portfolio-meta">
+                  <span><i class="fa-regular fa-clock"></i> 3 Months</span>
+                  <span class="badge">Data</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- ACHIEVEMENTS (3) -->
+            <div class="glass-card portfolio-card" data-category="achievement" onclick="openLightbox(this)">
+              <div class="portfolio-thumb">
+                <img src="./images/archivements/CODE CARNIVAL Hackathon.jpg" alt="CODE CARNIVAL Hackathon" />
+                <div class="portfolio-overlay">
+                  <div class="overlay-btn"><i class="fa-solid fa-expand"></i></div>
+                </div>
+              </div>
+              <div class="portfolio-body">
+                <span class="portfolio-category-tag" style="color: var(--accent-amber);">Hackathon Honor</span>
+                <h4 class="portfolio-item-title">CODE CARNIVAL Hackathon</h4>
+                <div class="portfolio-meta">
+                  <span><i class="fa-regular fa-clock"></i> 48 Hours Non-Stop</span>
+                  <span class="badge" style="background: rgba(245, 158, 11, 0.15); color: #f59e0b;">Hackathon</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="glass-card portfolio-card" data-category="achievement" onclick="openLightbox(this)">
+              <div class="portfolio-thumb">
+                <img src="./images/archivements/Workshop on Docker.jpg" alt="Workshop on Docker" />
+                <div class="portfolio-overlay">
+                  <div class="overlay-btn"><i class="fa-solid fa-expand"></i></div>
+                </div>
+              </div>
+              <div class="portfolio-body">
+                <span class="portfolio-category-tag" style="color: var(--accent-cyan);">Hands-on Workshop</span>
+                <h4 class="portfolio-item-title">Advanced Workshop on Docker</h4>
+                <div class="portfolio-meta">
+                  <span><i class="fa-regular fa-clock"></i> 2 Days Intensive</span>
+                  <span class="badge" style="background: rgba(6, 182, 212, 0.15); color: #06b6d4;">DevOps</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="glass-card portfolio-card" data-category="achievement" onclick="openLightbox(this)">
+              <div class="portfolio-thumb">
+                <img src="./images/archivements/International Workshop on Current Programming-1.png"
+                  alt="International Workshop on Current Programming" />
+                <div class="portfolio-overlay">
+                  <div class="overlay-btn"><i class="fa-solid fa-expand"></i></div>
+                </div>
+              </div>
+              <div class="portfolio-body">
+                <span class="portfolio-category-tag" style="color: var(--accent-emerald);">International Summit</span>
+                <h4 class="portfolio-item-title">Current Programming Trends Workshop</h4>
+                <div class="portfolio-meta">
+                  <span><i class="fa-regular fa-clock"></i> Intensive Session</span>
+                  <span class="badge">International</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- WEBINARS (7) -->
+            <div class="glass-card portfolio-card" data-category="webinar" onclick="openLightbox(this)">
+              <div class="portfolio-thumb">
+                <img src="./images/webinar/Android development-1.png" alt="Android Development Webinar" />
+                <div class="portfolio-overlay">
+                  <div class="overlay-btn"><i class="fa-solid fa-expand"></i></div>
+                </div>
+              </div>
+              <div class="portfolio-body">
+                <span class="portfolio-category-tag">Technical Webinar</span>
+                <h4 class="portfolio-item-title">Modern Android App Development</h4>
+                <div class="portfolio-meta">
+                  <span><i class="fa-regular fa-clock"></i> 2 Hours</span>
+                  <span class="badge">Mobile</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="glass-card portfolio-card" data-category="webinar" onclick="openLightbox(this)">
+              <div class="portfolio-thumb">
+                <img src="./images/webinar/Cloud Computing Trends-1.png" alt="Cloud Computing Trends Webinar" />
+                <div class="portfolio-overlay">
+                  <div class="overlay-btn"><i class="fa-solid fa-expand"></i></div>
+                </div>
+              </div>
+              <div class="portfolio-body">
+                <span class="portfolio-category-tag">Technical Webinar</span>
+                <h4 class="portfolio-item-title">Cloud Computing Trends & Cloud Native</h4>
+                <div class="portfolio-meta">
+                  <span><i class="fa-regular fa-clock"></i> 2 Hours</span>
+                  <span class="badge">Cloud</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="glass-card portfolio-card" data-category="webinar" onclick="openLightbox(this)">
+              <div class="portfolio-thumb">
+                <img src="./images/webinar/Trends and Future of Full Stack Development-1.png"
+                  alt="Trends in Full Stack Development" />
+                <div class="portfolio-overlay">
+                  <div class="overlay-btn"><i class="fa-solid fa-expand"></i></div>
+                </div>
+              </div>
+              <div class="portfolio-body">
+                <span class="portfolio-category-tag">Technical Webinar</span>
+                <h4 class="portfolio-item-title">Future of Full Stack Development</h4>
+                <div class="portfolio-meta">
+                  <span><i class="fa-regular fa-clock"></i> 2 Hours</span>
+                  <span class="badge">Web</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="glass-card portfolio-card" data-category="webinar" onclick="openLightbox(this)">
+              <div class="portfolio-thumb">
+                <img src="./images/webinar/How to Create Mobile App with Flutter-1.png" alt="Mobile App with Flutter" />
+                <div class="portfolio-overlay">
+                  <div class="overlay-btn"><i class="fa-solid fa-expand"></i></div>
+                </div>
+              </div>
+              <div class="portfolio-body">
+                <span class="portfolio-category-tag">Technical Webinar</span>
+                <h4 class="portfolio-item-title">Creating Mobile Apps with Flutter</h4>
+                <div class="portfolio-meta">
+                  <span><i class="fa-regular fa-clock"></i> 2 Hours</span>
+                  <span class="badge">Flutter</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="glass-card portfolio-card" data-category="webinar" onclick="openLightbox(this)">
+              <div class="portfolio-thumb">
+                <img src="./images/webinar/Live Project Training and Documentation-1.png"
+                  alt="Live Project Training and Documentation" />
+                <div class="portfolio-overlay">
+                  <div class="overlay-btn"><i class="fa-solid fa-expand"></i></div>
+                </div>
+              </div>
+              <div class="portfolio-body">
+                <span class="portfolio-category-tag">Technical Webinar</span>
+                <h4 class="portfolio-item-title">Live Project Training & Documentation</h4>
+                <div class="portfolio-meta">
+                  <span><i class="fa-regular fa-clock"></i> 2 Hours</span>
+                  <span class="badge">Engineering</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="glass-card portfolio-card" data-category="webinar" onclick="openLightbox(this)">
+              <div class="portfolio-thumb">
+                <img src="./images/webinar/Prepare for a more Cyber Security Trends-1.png"
+                  alt="Cyber Security Trends Webinar" />
+                <div class="portfolio-overlay">
+                  <div class="overlay-btn"><i class="fa-solid fa-expand"></i></div>
+                </div>
+              </div>
+              <div class="portfolio-body">
+                <span class="portfolio-category-tag">Technical Webinar</span>
+                <h4 class="portfolio-item-title">Preparing for Cyber Security Trends</h4>
+                <div class="portfolio-meta">
+                  <span><i class="fa-regular fa-clock"></i> 2 Hours</span>
+                  <span class="badge">Security</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="glass-card portfolio-card" data-category="webinar" onclick="openLightbox(this)">
+              <div class="portfolio-thumb">
+                <img src="./images/webinar/Career in Digital Marketing-1.png"
+                  alt="Career in Digital Marketing Webinar" />
+                <div class="portfolio-overlay">
+                  <div class="overlay-btn"><i class="fa-solid fa-expand"></i></div>
+                </div>
+              </div>
+              <div class="portfolio-body">
+                <span class="portfolio-category-tag">Industry Webinar</span>
+                <h4 class="portfolio-item-title">Career Strategies in Digital Marketing</h4>
+                <div class="portfolio-meta">
+                  <span><i class="fa-regular fa-clock"></i> 2 Days</span>
+                  <span class="badge">Marketing</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================================================================
+             5. CONTACT SECTION
+             =================================================================== -->
+      <section class="section" id="contact">
+        <div class="content-container">
+          <div class="section-header">
+            <span class="section-tag"><i class="fa-solid fa-envelope-open-text"></i> Reach Out</span>
+            <h2 class="section-title">Contact</h2>
+            <p class="section-desc">
+              Have a job opportunity, project inquiry, or question? Connect with me directly through any channel below.
+            </p>
+          </div>
+
+          <div class="contact-wrapper">
+            <!-- Contact Methods 2x2 Grid -->
+            <div class="contact-grid">
+              <!-- Method 1: Email -->
+              <div class="glass-card contact-method-card">
+                <div class="contact-icon-box">
+                  <i class="fa-solid fa-envelope"></i>
+                </div>
+                <div class="contact-details">
+                  <span class="contact-label">Email Address</span>
+                  <a href="mailto:monijbhatti555@gmail.com" class="contact-value">monijbhatti555@gmail.com</a>
+                </div>
+                <button class="copy-btn" data-copy="monijbhatti555@gmail.com" title="Copy Email">
+                  <i class="fa-regular fa-copy"></i>
+                  <span>Copy</span>
+                </button>
+              </div>
+
+              <!-- Method 2: Phone -->
+              <div class="glass-card contact-method-card">
+                <div class="contact-icon-box">
+                  <i class="fa-solid fa-phone"></i>
+                </div>
+                <div class="contact-details">
+                  <span class="contact-label">Phone &amp; WhatsApp</span>
+                  <a href="tel:+919265215405" class="contact-value">+91 92652 15405</a>
+                </div>
+                <button class="copy-btn" data-copy="+919265215405" title="Copy Phone">
+                  <i class="fa-regular fa-copy"></i>
+                  <span>Copy</span>
+                </button>
+              </div>
+
+              <!-- Method 3: LinkedIn -->
+              <div class="glass-card contact-method-card">
+                <div class="contact-icon-box">
+                  <i class="fa-brands fa-linkedin-in"></i>
+                </div>
+                <div class="contact-details">
+                  <span class="contact-label">LinkedIn Profile</span>
+                  <a href="https://www.linkedin.com/in/bhatti-monij-4896a1252/" target="_blank"
+                    rel="noopener noreferrer" class="contact-value">
+                    linkedin.com/in/bhatti-monij
+                  </a>
+                </div>
+                <a href="https://www.linkedin.com/in/bhatti-monij-4896a1252/" target="_blank" rel="noopener noreferrer"
+                  class="copy-btn" style="text-decoration: none;">
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                  <span>Visit</span>
+                </a>
+              </div>
+
+              <!-- Method 4: Location -->
+              <div class="glass-card contact-method-card">
+                <div class="contact-icon-box">
+                  <i class="fa-solid fa-location-dot"></i>
+                </div>
+                <div class="contact-details">
+                  <span class="contact-label">Location</span>
+                  <span class="contact-value">Rajkot, Gujarat, India</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Direct Action Banner -->
+            <div class="glass-card contact-cta-banner">
+              <div class="contact-cta-info">
+                <div class="status-pill" style="align-self: flex-start;">
+                  <span class="status-dot"></span>
+                  <span>Open for Work</span>
+                </div>
+                <h3>Let&rsquo;s Connect Directly</h3>
+                <p>
+                  Available for PHP &amp; WordPress Developer roles. Reach out via email, phone, or LinkedIn for a quick
+                  conversation.
                 </p>
-                <a href="https://www.instagram.com/techworldajit/" target="_blank" class="btn">Download CV</a>
               </div>
-              <div class="home-img padd-15">
-                <img src="./images/hero.png" alt="Monij Bhatti" />
-              </div>
-            </div>
-          </div>
-        </section>
-        <!-- ===== Home Section End ===== -->
-        <!-- ===== About Section Start ===== -->
-        <section class="about section" id="about">
-          <div class="container">
-            <div class="row">
-              <div class="section-title padd-15">
-                <h2>About Me</h2>
-              </div>
-            </div>
-            <div class="row">
-              <div class="about-content padd-15">
-                <div class="row">
-                  <div class="about-text padd-15">
-                    <h3>
-                      I'm Monij Bhatti & i am a
-                      <span>Designer & Developer</span>
-                    </h3>
-                    <p style="text-align: justify;">
-                        Hello! I'm Monij Bhatt, a dedicated UX designer and web developer with a Master's degree in Computer Applications (MCA). My passion lies in creating intuitive and engaging user experiences through innovative design and development practices. I have a strong foundation in various programming languages and frameworks, including PHP, Laravel, Python, ASP.NET, C, C++, Java, JavaScript, Node.js, and AWS. With a keen eye for detail and a commitment to functionality, I strive to craft visually appealing interfaces that meet user needs and drive engagement.
-                    </p>
-                  </div>
-                </div>
-                <div class="row">
-                  <div class="personal-info padd-15">
-                    <div class="row">
-                      <div class="info-item padd-15">
-                        <p>Birthday : <span>24 Octomber 2002</span></p>
-                      </div>
-                      <div class="info-item padd-15">
-                        <p>Age : <span>22</span></p>
-                      </div>
-                      <div class="info-item padd-15">
-                        <p>Social Media : <span><a href="https://www.linkedin.com/in/bhatti-monij-4896a1252/" target="_blank" >Linkedin</a></span> </p>
-                      </div>
-                      <div class="info-item padd-15">
-                        <p>Email : <span>monijbhatti555@gmail.com </span></p>
-                      </div>
-                      <div class="info-item padd-15">
-                        <p>Degree : <span>MCA</span></p>
-                      </div>
-                      <div class="info-item padd-15">
-                        <p>Phone : <span>+91 92652 15405</span></p>
-                      </div>
-                      <div class="info-item padd-15">
-                        <p>City : <span>Rajkot Gujarat India</span></p>
-                      </div>
-                      <div class="info-item padd-15">
-                        <p>Freelance : <span>Available</span></p>
-                      </div>
-                    </div>
-                    <div class="row">
-                      <div class="buttons padd-15">
-                        <a
-                          href="#contact"
-                          data-section-index="1"
-                          class="btn hire-me"
-                          >Hire Me</a
-                        >
-                      </div>
-                    </div>
-                  </div>
-                  <div class="skills padd-15">
-                    <div class="row">
-                      <div class="skill-item padd-15">
-                        <h5>Web Developer</h5>
-                        <div class="progress">
-                          <div class="progress-in" style="width: 88%"></div>
-                          <div class="skill-percent">88%</div>
-                        </div>
-                      </div>
-                      <div class="skill-item padd-15">
-                        <h5>Video Editing</h5>
-                        <div class="progress">
-                          <div class="progress-in" style="width: 86%"></div>
-                          <div class="skill-percent">86%</div>
-                        </div>
-                      </div>
-                      <div class="skill-item padd-15">
-                        <h5>AWS - DevOps</h5>
-                        <div class="progress">
-                          <div class="progress-in" style="width: 80%"></div>
-                          <div class="skill-percent">80%</div>
-                        </div>
-                      </div>
-                      <div class="skill-item padd-15">
-                        <h5>Python Development</h5>
-                        <div class="progress">
-                          <div class="progress-in" style="width: 56%"></div>
-                          <div class="skill-percent">56%</div>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <div class="row">
-                  <div class="education padd-15">
-                    <h3 class="title">Education</h3>
-                    <div class="row">
-                      <div class="timeline-box padd-15">
-                        <div class="timeline shadow-dark">
-                          <!-- ===== timeline item ===== -->
-                          <div class="timeline-item">
-                            <div class="circle-dot"></div>
-                            <h3 class="timeline-date">
-                              <i class="fa fa-calendar"></i> 2023 - 2025
-                            </h3>
-                            <h4 class="timeline-title">
-                                Master of Computer Applications (MCA) - Atmiya University, Rajkot
-                            </h4>
-                            <p class="timeline-text">
-                                I recently completed my Master of Computer Applications (MCA) at Atmiya University. This advanced degree further deepened my expertise, equipping me with in-depth knowledge in areas like software engineering, data structures, advanced programming, and emerging technologies. The program included hands-on experience with project-based learning, helping me to build a strong skill set for real-world application development and problem-solving.
-                            </p>
-                          </div>
-
-                          <div class="timeline-item">
-                            <div class="circle-dot"></div>
-                            <h3 class="timeline-date">
-                              <i class="fa fa-calendar"></i> 2020 - 2023
-                            </h3>
-                            <h4 class="timeline-title">
-                                Bachelor of Computer Applications (BCA) - Saurashtra University
-                            </h4>
-                            <p class="timeline-text">
-                                I completed my Bachelor of Computer Applications (BCA) from Saurashtra University, where I developed a strong foundation in computer science, focusing on essential programming languages and software development concepts. Through this program, I gained practical skills in various aspects of web and application development, including database management, algorithm design, and core programming principles.
-                            </p>
-                          </div>
-                          <!-- ===== timeline item ===== -->
-                          <div class="timeline-item">
-                            <div class="circle-dot"></div>
-                            <h3 class="timeline-date">
-                              <i class="fa fa-calendar"></i> 2019 - 2020
-                            </h3>
-                            <h4 class="timeline-title">
-                                Higher Secondary (HSC) - 12th Grade (GSEB)
-                            </h4>
-                            <p class="timeline-text">
-                                I also completed my 12th grade in the Science stream at MB Ajmera High School, where I developed essential analytical and quantitative skills that have supported my path in computer applications.
-                            </p>
-                          </div>
-                          <!-- ===== timeline item ===== -->
-                          <div class="timeline-item">
-                            <div class="circle-dot"></div>
-                            <h3 class="timeline-date">
-                              <i class="fa fa-calendar"></i> 2017 - 2018
-                            </h3>
-                            <h4 class="timeline-title">
-                                Secondary School (SSC) - 10th Grade (GSEB)
-                            </h4>
-                            <p class="timeline-text">
-                                I completed my 10th grade at MB Ajmera High School in Vinchhiya, under the Gujarat Secondary and Higher Secondary Education Board (GSEB), gaining a strong foundation in core academic subjects.
-                            </p>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                  <div class="experience padd-15">
-                    <h3 class="title">Experience</h3>
-                    <div class="row">
-                      <div class="timeline-box padd-15">
-                        <div class="timeline shadow-dark">
-                          <!-- ===== timeline item ===== -->
-                          <div class="timeline-item">
-                            <div class="circle-dot"></div>
-                            <h3 class="timeline-date">
-                              <i class="fa fa-calendar"></i> 2022 - Working
-                            </h3>
-                            <h4 class="timeline-title">
-                              Work as a Freelance - 1 years
-                            </h4>
-                            <p class="timeline-text">
-                              Worked as a Freelancer at Fiverr & for Offline Clients National and
-International
-                            </p>
-                          </div>
-                          <!-- ===== timeline item ===== -->
-                          <div class="timeline-item">
-                            <div class="circle-dot"></div>
-                            <h3 class="timeline-date">
-                                <i class="fa fa-calendar"></i> 2022 - Present
-                            </h3>
-                            <h4 class="timeline-title">
-                                Computer Operator and Teacher - 1 Year
-                            </h4>
-                            <p class="timeline-text">
-                                Worked as a computer operator and teacher at Shantiniketan School, managing computer operations and providing foundational computer education to students.
-                            </p>
-                        </div>
-                          <!-- ===== timeline item ===== -->
-       
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
+              <div class="contact-cta-actions">
+                <a href="mailto:monijbhatti555@gmail.com" class="btn btn-primary">
+                  <i class="fa-solid fa-envelope"></i>
+                  <span>Send Email</span>
+                </a>
+                <a href="https://www.linkedin.com/in/bhatti-monij-4896a1252/" target="_blank" rel="noopener noreferrer"
+                  class="btn btn-secondary">
+                  <i class="fa-brands fa-linkedin-in"></i>
+                  <span>LinkedIn</span>
+                </a>
+                <button class="btn btn-secondary btn-open-resume">
+                  <i class="fa-solid fa-file-lines"></i>
+                  <span>View CV</span>
+                </button>
               </div>
             </div>
           </div>
-        </section>
-        <!-- ===== About Section End ===== -->
-        <!-- ===== Services Section Start ===== -->
-        <section class="service section" id="services">
-          <div class="container">
-            <div class="row">
-              <div class="section-title padd-15">
-                <h2>Services</h2>
-              </div>
-            </div>
-            <div class="row">
-              <!-- ===== Service item Start ====== -->
-              <div class="service-item padd-15">
-                <div class="service-item-inner">
-                  <div class="icon">
-                    <i class="fa fa-mobile-alt"></i>
-                  </div>
-                  <h4>App Design</h4>
-                  <p>
-                    I design Apps that not only look beautiful but also offer exceptional functionality.
-                  </p>
-                </div>
-              </div>
-              <!-- ===== Service item End ====== -->
-              <!-- ===== Service item Start ====== -->
-              <div class="service-item padd-15">
-                <div class="service-item-inner">
-                  <div class="icon">
-                    <i class="fa fa-laptop-code"></i>
-                  </div>
-                  <h4>Web Design</h4>
-                  <p>
-                    I design Website that not only look beautiful but also offer exceptional functionality 
-                  </p>
-                </div>
-              </div>
-              <!-- ===== Service item End ====== -->
-              <!-- ===== Service item Start ====== -->
-              <div class="service-item padd-15">
-                <div class="service-item-inner">
-                  <div class="icon">
-                    <i class="fa fa-palette"></i>
-                  </div>
-                  <h4>Graphics Design</h4>
-                  <p>
-                    I design graphics that not only look beautiful but also convey deep meaning and purpose.
-                  </p>
-                </div>
-              </div>
-              <!-- ===== Service item End ====== -->
-              <!-- ===== Service item Start ====== -->
-              <div class="service-item padd-15">
-                <div class="service-item-inner">
-                  <div class="icon">
-                    <i class="fa fa-code"></i>
-                  </div>
-                  <h4>Web Development</h4>
-                  <p>
-                    I develop Website that not only look beautiful but also offer exceptional functionality 
-                  </p>
-                </div>
-              </div>
-              <!-- ===== Service item End ====== -->
-              <!-- ===== Service item Start ====== -->
-              <div class="service-item padd-15">
-                <div class="service-item-inner">
-                  <div class="icon">
-                    <i class="fa fa-film"></i>
-                  </div>
-                  <h4>Video Editor</h4>
-                  <p>
-                    I edit videos that not only look beautiful but also engage and captivate audiences.
-                  </p>
-                </div>
-              </div>
-              <!-- ===== Service item End ====== -->
-              <!-- ===== Service item Start ====== -->
-              <div class="service-item padd-15">
-                <div class="service-item-inner">
-                  <div class="icon">
-                    <i class="fa fa-laptop"></i>
-                  </div>
-                  <h4>UI / UX Design</h4>
-                  <p>
-                    I design UI/UX that not only looks beautiful but also understands user requirements and behavior.
-                  </p>
-                </div>
-              </div>
-              <!-- ===== Service item End ====== -->
-            </div>
-          </div>
-        </section>
-        <!-- ===== Services Section End ===== -->
-        <!-- ===== Portfolio Section Start ===== -->
-        <section class="portfolio section" id="portfolio">
-          <div class="container">
-            <div class="row">
-              <div class="section-title padd-15">
-                <h2>Portfolio</h2>
-              </div>
-            </div>
-            <div class="row">
-              <div class="portfolio-heading padd-15">
-                <h2>My Courses :</h2>
-              </div>
-            </div>
-            <div class="row">
-              <!-- ====== portfolio item start ====== -->
-              <div class="portfolio-item scl padd-15">
-                <div class="portfolio-item-inner shadow-dark">
-                    <div class="portfolio-img">
-                        <img src="./images/courses/MERN Stack Fundamentals-1.png" alt="" onclick="openModal(this)"/>
-                    </div>
-                    <div class="portfolio-info">
-                        <h4 class="course-name" style="font-weight: bold; color: #FFD700;">MERN Stack Fundamentals</h4>
-                        <p class="course-duration" style="font-style: italic; color: #A9A9A9;">Duration: 3 Months</p>
-                    </div>
-                </div>
-            </div>
+        </div>
+      </section>
+    </main>
+  </div>
 
-            <div class="portfolio-item scl padd-15">
-                <div class="portfolio-item-inner shadow-dark">
-                    <div class="portfolio-img">
-                        <img src="./images/courses/Data Structure & Algorithms in Java for Intermediate Level-1.png" alt="" onclick="openModal(this)"/>
-                    </div>
-                    <div class="portfolio-info">
-                        <h4 class="course-name" style="font-weight: bold; color: #FFD700;">Data Structure & Algorithms in Java for Intermediate</h4>
-                        <p class="course-duration" style="font-style: italic; color: #A9A9A9;">Duration: 3 Months</p>
-                    </div>
-                </div>
-            </div>
-
-            <div class="portfolio-item scl padd-15">
-                <div class="portfolio-item-inner shadow-dark">
-                    <div class="portfolio-img">
-                        <img src="./images/courses/Cyber Security Threats-1.png" alt="" onclick="openModal(this)"/>
-                    </div>
-                    <div class="portfolio-info">
-                        <h4 class="course-name" style="font-weight: bold; color: #FFD700;">Cyber Security Threats</h4>
-                        <p class="course-duration" style="font-style: italic; color: #A9A9A9;">Duration: 3 Months</p>
-                    </div>
-                </div>
-            </div>
-
-            
-            <div class="portfolio-item scl padd-15">
-                <div class="portfolio-item-inner shadow-dark">
-                    <div class="portfolio-img">
-                        <img src="./images/courses/ChatGPT for Coders-1.png" alt="" onclick="openModal(this)"/>
-                    </div>
-                    <div class="portfolio-info">
-                        <h4 class="course-name" style="font-weight: bold; color: #FFD700;">ChatGPT for Coders</h4>
-                        <p class="course-duration" style="font-style: italic; color: #A9A9A9;">Duration: 3 Months</p>
-                    </div>
-                </div>
-            </div>
-
-            
-            <div class="portfolio-item scl padd-15">
-                <div class="portfolio-item-inner shadow-dark">
-                    <div class="portfolio-img">
-                        <img src="./images/courses/Angular7 for Advanced Level-1.png" alt="" onclick="openModal(this)"/>
-                    </div>
-                    <div class="portfolio-info">
-                        <h4 class="course-name" style="font-weight: bold; color: #FFD700;">Angular7 for Advanced Level</h4>
-                        <p class="course-duration" style="font-style: italic; color: #A9A9A9;">Duration: 3 Months</p>
-                    </div>
-                </div>
-            </div>
-
-            <div class="portfolio-item scl padd-15">
-                <div class="portfolio-item-inner shadow-dark">
-                    <div class="portfolio-img">
-                        <img src="./images/courses/Network Security-1.png" alt="" onclick="openModal(this)"/>
-                    </div>
-                    <div class="portfolio-info">
-                        <h4 class="course-name" style="font-weight: bold; color: #FFD700;">Network Security</h4>
-                        <p class="course-duration" style="font-style: italic; color: #A9A9A9;">Duration: 3 Months</p>
-                    </div>
-                </div>
-            </div>
-
-            <div class="portfolio-item scl padd-15">
-                <div class="portfolio-item-inner shadow-dark">
-                    <div class="portfolio-img">
-                        <img src="./images/courses/PHP for Beginners-1.png" alt="" onclick="openModal(this)"/>
-                    </div>
-                    <div class="portfolio-info">
-                        <h4 class="course-name" style="font-weight: bold; color: #FFD700;">PHP for Beginners</h4>
-                        <p class="course-duration" style="font-style: italic; color: #A9A9A9;">Duration: 3 Months</p>
-                    </div>
-                </div>
-            </div>
-
-            <div class="portfolio-item scl padd-15">
-                <div class="portfolio-item-inner shadow-dark">
-                    <div class="portfolio-img">
-                        <img src="./images/courses/Python for Data Science-1.png" alt="" onclick="openModal(this)"/>
-                    </div>
-                    <div class="portfolio-info">
-                        <h4 class="course-name" style="font-weight: bold; color: #FFD700;">Python for Data Science</h4>
-                        <p class="course-duration" style="font-style: italic; color: #A9A9A9;">Duration: 3 Months</p>
-                    </div>
-                </div>
-            </div>
-
-            <div class="portfolio-item scl padd-15">
-                <div class="portfolio-item-inner shadow-dark">
-                    <div class="portfolio-img">
-                        <img src="./images/courses/R Programming in Hindi-1.png" alt="" onclick="openModal(this)"/>
-                    </div>
-                    <div class="portfolio-info">
-                        <h4 class="course-name" style="font-weight: bold; color: #FFD700;">R Programming</h4>
-                        <p class="course-duration" style="font-style: italic; color: #A9A9A9;">Duration: 3 Months</p>
-                    </div>
-                </div>
-            </div>
-            
-              <!-- ====== portfolio item End ====== -->
-              <div class="row">
-                <div class="portfolio-heading padd-15">
-                    <h2>Archivements:</h2>
-                </div>
-            </div>
-            <div class="row">
-                <!-- ====== portfolio item start ====== -->
-                <div class="portfolio-item scl padd-15">
-                    <div class="portfolio-item-inner shadow-dark">
-                        <div class="portfolio-img">
-                            <img src="./images/archivements/CODE CARNIVAL Hackathon.jpg" alt="" onclick="openModal(this)"/>
-                        </div>
-                        <div class="portfolio-info">
-                            <h4 class="course-name" style="font-weight: bold; color: #FFD700;">CODE CARNIVAL Hackathon</h4>
-                            <p class="course-duration" style="font-style: italic; color: #A9A9A9;">Duration: 48 Hours</p>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="portfolio-item scl padd-15">
-                    <div class="portfolio-item-inner shadow-dark">
-                        <div class="portfolio-img">
-                            <img src="./images/archivements/Workshop on Docker.jpg" alt="" onclick="openModal(this)"/>
-                        </div>
-                        <div class="portfolio-info">
-                            <h4 class="course-name" style="font-weight: bold; color: #FFD700;">Workshop on Docker</h4>
-                            <p class="course-duration" style="font-style: italic; color: #A9A9A9;">Duration: 2 Days</p>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="portfolio-item scl padd-15">
-                    <div class="portfolio-item-inner shadow-dark">
-                        <div class="portfolio-img">
-                            <img src="./images/archivements/International Workshop on Current Programming-1.png" alt="" onclick="openModal(this)"/>
-                        </div>
-                        <div class="portfolio-info">
-                            <h4 class="course-name" style="font-weight: bold; color: #FFD700;">International Workshop on Current Programming</h4>
-                            <p class="course-duration" style="font-style: italic; color: #A9A9A9;">Duration: 2 Hours</p>
-                        </div>
-                    </div>
-                </div>
-              <!-- ====== portfolio item End ====== -->
-            </div>
-            <div class="row">
-                <div class="portfolio-heading padd-15">
-                    <h2>Webinars:</h2>
-                </div>
-            </div>
-            <div class="row">
-                <!-- ====== portfolio item start ====== -->
-                <div class="portfolio-item scl padd-15">
-                    <div class="portfolio-item-inner shadow-dark">
-                        <div class="portfolio-img">
-                            <img src="./images/webinar/Android development-1.png" alt="" onclick="openModal(this)"/>
-                        </div>
-                        <div class="portfolio-info">
-                            <h4 class="course-name" style="font-weight: bold; color: #FFD700;">Android Development</h4>
-                            <!-- <p class="course-duration" style="font-style: italic; color: #A9A9A9;">Duration: 48 Hours</p> -->
-                        </div>
-                    </div>
-                </div>
-
-                <div class="portfolio-item scl padd-15">
-                    <div class="portfolio-item-inner shadow-dark">
-                        <div class="portfolio-img">
-                            <img src="./images/webinar/Career in Digital Marketing-1.png" alt="" onclick="openModal(this)"/>
-                        </div>
-                        <div class="portfolio-info">
-                            <h4 class="course-name" style="font-weight: bold; color: #FFD700;">Career in Digital Marketing</h4>
-                            <!-- <p class="course-duration" style="font-style: italic; color: #A9A9A9;">Duration: 2 Days</p> -->
-                        </div>
-                    </div>
-                </div>
-
-                <div class="portfolio-item scl padd-15">
-                    <div class="portfolio-item-inner shadow-dark">
-                        <div class="portfolio-img">
-                            <img src="./images/webinar/Cloud Computing Trends-1.png" alt="" onclick="openModal(this)"/>
-                        </div>
-                        <div class="portfolio-info">
-                            <h4 class="course-name" style="font-weight: bold; color: #FFD700;">Cloud Computing Trends</h4>
-                            <!-- <p class="course-duration" style="font-style: italic; color: #A9A9A9;">Duration: 2 Hours</p> -->
-                        </div>
-                    </div>
-                </div>
-
-                <div class="portfolio-item scl padd-15">
-                    <div class="portfolio-item-inner shadow-dark">
-                        <div class="portfolio-img">
-                            <img src="./images/webinar/How to Create Mobile App with Flutter-1.png" alt="" onclick="openModal(this)"/>
-                        </div>
-                        <div class="portfolio-info">
-                            <h4 class="course-name" style="font-weight: bold; color: #FFD700;">How to Create Mobile App with Flutter</h4>
-                            <!-- <p class="course-duration" style="font-style: italic; color: #A9A9A9;">Duration: 2 Hours</p> -->
-                        </div>
-                    </div>
-                </div>
-
-                <div class="portfolio-item scl padd-15">
-                    <div class="portfolio-item-inner shadow-dark">
-                        <div class="portfolio-img">
-                            <img src="./images/webinar/How to Create Mobile App with Flutter-1.png" alt="" onclick="openModal(this)"/>
-                        </div>
-                        <div class="portfolio-info">
-                            <h4 class="course-name" style="font-weight: bold; color: #FFD700;">How to Create Mobile App with Flutter</h4>
-                            <!-- <p class="course-duration" style="font-style: italic; color: #A9A9A9;">Duration: 2 Hours</p> -->
-                        </div>
-                    </div>
-                </div>
-
-                <div class="portfolio-item scl padd-15">
-                    <div class="portfolio-item-inner shadow-dark">
-                        <div class="portfolio-img">
-                            <img src="./images/webinar/Live Project Training and Documentation-1.png" alt="" onclick="openModal(this)"/>
-                        </div>
-                        <div class="portfolio-info">
-                            <h4 class="course-name" style="font-weight: bold; color: #FFD700;">Live Project Training and Documentation</h4>
-                            <!-- <p class="course-duration" style="font-style: italic; color: #A9A9A9;">Duration: 2 Hours</p> -->
-                        </div>
-                    </div>
-                </div>
-
-                <div class="portfolio-item scl padd-15">
-                    <div class="portfolio-item-inner shadow-dark">
-                        <div class="portfolio-img">
-                            <img src="./images/webinar/Prepare for a more Cyber Security Trends-1.png" alt="" onclick="openModal(this)"/>
-                        </div>
-                        <div class="portfolio-info">
-                            <h4 class="course-name" style="font-weight: bold; color: #FFD700;">Prepare for a more Cyber Security Trends</h4>
-                            <!-- <p class="course-duration" style="font-style: italic; color: #A9A9A9;">Duration: 2 Hours</p> -->
-                        </div>
-                    </div>
-                </div>
-
-                <div class="portfolio-item scl padd-15">
-                    <div class="portfolio-item-inner shadow-dark">
-                        <div class="portfolio-img">
-                            <img src="./images/webinar/Trends and Future of Full Stack Development-1.png" alt="" onclick="openModal(this)"/>
-                        </div>
-                        <div class="portfolio-info">
-                            <h4 class="course-name" style="font-weight: bold; color: #FFD700;">Trends and Future of Full Stack Development</h4>
-                            <!-- <p class="course-duration" style="font-style: italic; color: #A9A9A9;">Duration: 2 Hours</p> -->
-                        </div>
-                    </div>
-                </div>
-              <!-- ====== portfolio item End ====== -->
-            </div>
-             
-
-                            <!-- Modal -->
-                            <div id="modal" class="modal">
-                                <span class="modal-close" onclick="closeModal()">&times;</span>
-                                <img id="modal-image" class="modal-content" />
-                            </div>
-            </section>
-           
-          </div>
-          
-        <!-- ===== Portfolio Section End ===== -->
-        <!-- ===== Contact Section Start ===== -->
-        <section class="contact section" id="contact">
-          <div class="container">
-            <div class="row">
-              <div class="section-title padd-15">
-                <h2>Contact Me</h2>
-              </div>
-            </div>
-            
-            <h3 class="contact-title padd-15">Have Any Questions ?</h3>
-            <h4 class="contact-sub-title padd-15">
-              I'M VERY RESPOSIVE TO MESSAGES
-            </h4>
-            <!-- ---------------------------------------------my edit -->
-            <div class="centerr">
-              <a
-                            href="mailto:monijbhatti555@gmail.com"
-                            data-section-index="1"
-                            class="btn  mybtnn "
-                            >Send me an Email</a
-                          >
-                </div>
-                <br><hr class="hrcol"><br><br>
-              
-              
-             <!-- ---------------------------------------------my edit -->
-            <!-- <h4 class="contact-sub-title padd-15">I'M AT YOUR SERVICES</h4> -->
-            <div class="row">
-              <!-- ===== Contact info item start ====== -->
-              <div class="contact-info-item padd-15">
-                <div class="icon"><i class="fa fa-envelope"></i></div>
-                <h4>Email</h4>
-                <p>monijbhatti555@gmail.com </p>
-              </div>
-              <!-- ===== Contact info item end ====== -->
-              <!-- ===== Contact info item start ====== -->
-              <div class="contact-info-item padd-15">
-                <div class="icon"><i class="fa fa-phone"></i></div>
-                <h4>Call Us On</h4>
-                <p>+91 92652 15405</p>
-              </div>
-              <!-- ===== Contact info item end ====== -->
-              <!-- ===== Contact info item start ====== -->
-              <div class="contact-info-item padd-15">
-                <div class="icon"><i class="fa fa-map-marker-alt"></i></div>
-                <h4>Address</h4>
-                <p>Rajkot</p>
-              </div>
-              <!-- ===== Contact info item end ====== -->
-              
-              <!-- ===== Contact info item start ====== -->
-              <div class="contact-info-item padd-15">
-                <div class="icon"><i class="fa fa-globe-europe"></i></div>
-                <h4>Website</h4>
-                <p>www.domain.com</p>
-              </div>
-              <!-- ===== Contact info item end ====== -->
-              
-            </div>
-            <!-- <h3 class="contact-title padd-15">SEND ME AN EMAIL</h3> -->
-            
-            
-            <!-- ====== Contact Form ====== -->
-            <!-- <div class="row">
-              <div class="contact-form padd-15">
-                <div class="row">
-                  <div class="form-item col-6 padd-15">
-                    <div class="form-group">
-                      <input
-                        type="text"
-                        class="form-control"
-                        placeholder="Name" />
-                    </div>
-                  </div>
-                  <div class="form-item col-6 padd-15">
-                    <div class="form-group">
-                      <input
-                        type="email"
-                        class="form-control"
-                        placeholder="Email" />
-                    </div>
-                  </div>
-                </div>
-                <div class="row">
-                  <div class="form-item col-12 padd-15">
-                    <div class="form-group">
-                      <input
-                        type="text"
-                        class="form-control"
-                        placeholder="Subject" />
-                    </div>
-                  </div>
-                </div>
-                <div class="row">
-                  <div class="form-item col-12 padd-15">
-                    <div class="form-group">
-                      <textarea
-                        name=""
-                        class="form-control"
-                        id=""
-                        placeholder="Message"></textarea>
-                    </div>
-                  </div>
-                </div>
-                <div class="row">
-                  <div class="form-item col-12 padd-15">
-                    <button type="submit" class="btn">Send Message</button> -->
-                    
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-        <!-- ===== Contact Section End ===== -->
+  <!-- ===================================================================
+         INTERACTIVE RESUME / CV MODAL (FULL SCREEN & ATS/PRINT-READY)
+         =================================================================== -->
+  <div id="resume-modal" class="resume-modal" role="dialog" aria-modal="true"
+    aria-label="Monij Bhatti Professional Resume">
+    <div class="resume-modal-container">
+      <!-- Modal Actions Header Bar -->
+      <div class="resume-modal-topbar">
+        <div class="modal-actions-left">
+          <span class="modal-title-tag"><i class="fa-solid fa-file-lines"></i> Professional Resume / CV</span>
+        </div>
+        <div class="modal-actions-right">
+          <button id="btn-print-resume" class="btn btn-primary btn-sm" title="Print or Save as PDF">
+            <i class="fa-solid fa-print"></i>
+            <span>Print / Save as PDF</span>
+          </button>
+          <button id="close-resume-modal" class="modal-close-btn" aria-label="Close modal">
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+        </div>
       </div>
-      <!-- ===== Main Content End ===== -->
-    </div>
-    <!-- ===== Main Container End ===== -->
-    <!-- ===== Style Switcher Start ===== -->
-    <div class="style-switcher">
-      <div class="style-switcher-toggler s-icon">
-        <i class="fas fa-cog fa-spin"></i>
-      </div>
-      <div class="day-night s-icon">
-        <i class="fas fa-moon"></i>
-      </div>
-      <h4>Theme Colors</h4>
-      <div class="colors">
-        <span class="color-1" onclick="setActiveStyle('color-1')"></span>
-        <span class="color-2" onclick="setActiveStyle('color-2')"></span>
-        <span class="color-3" onclick="setActiveStyle('color-3')"></span>
-        <span class="color-4" onclick="setActiveStyle('color-4')"></span>
-        <span class="color-5" onclick="setActiveStyle('color-5')"></span>
+
+      <!-- Resume Document Sheet -->
+      <div class="resume-sheet">
+        <!-- Document Header -->
+        <div class="cv-header">
+          <div class="cv-identity">
+            <h1 class="cv-name">MONIJ BHATTI</h1>
+            <div class="cv-target-role">PHP &amp; WordPress Developer &bull; MCA Post-Graduate</div>
+            <div class="cv-availability">
+              <i class="fa-solid fa-circle-check"></i> Open for Work
+            </div>
+          </div>
+          <div class="cv-contact-strip">
+            <span><i class="fa-solid fa-location-dot"></i> Rajkot, Gujarat, India</span>
+            <span><i class="fa-solid fa-phone"></i> <a href="tel:+919265215405">+91 92652 15405</a></span>
+            <span><i class="fa-solid fa-envelope"></i> <a
+                href="mailto:monijbhatti555@gmail.com">monijbhatti555@gmail.com</a></span>
+            <span><i class="fa-brands fa-linkedin"></i> <a href="https://www.linkedin.com/in/bhatti-monij-4896a1252/"
+                target="_blank" rel="noopener noreferrer">linkedin.com/in/bhatti-monij</a></span>
+            <span><i class="fa-solid fa-globe"></i> <a href="https://monijbhatti.github.io/Monij_Bhatti_Portfolio/"
+                target="_blank" rel="noopener noreferrer">monijbhatti.github.io/Monij_Bhatti_Portfolio</a></span>
+          </div>
+        </div>
+
+        <!-- Section: Executive Summary -->
+        <div class="cv-section">
+          <h4 class="cv-section-title"><i class="fa-solid fa-user"></i> Professional Summary</h4>
+          <p class="cv-summary-text">
+            <strong>PHP &amp; WordPress Developer</strong> and Master of Computer Applications (MCA) post-graduate with
+            <strong>1.5+ years of experience</strong> at <strong>Repute Infosystem, Rajkot</strong>. Specialized in
+            developing, customizing, and running <strong>QA testing</strong> for commercial WordPress plugins including
+            <strong>BookingPress</strong>, <strong>ARForms</strong>, and their multiple add-ons, alongside Core PHP
+            (OOP), MySQL, AJAX/REST APIs, responsive front-end development, and AI-assisted development tools.
+          </p>
+        </div>
+
+        <!-- Section: Core Competencies & Skills -->
+        <div class="cv-section">
+          <h4 class="cv-section-title"><i class="fa-solid fa-gears"></i> Technical Skills</h4>
+          <div class="cv-skills-grid">
+            <div class="cv-skill-group">
+              <h5>WordPress &amp; Plugin Development</h5>
+              <p>BookingPress, ARForms, Custom Plugin Development</p>
+            </div>
+            <div class="cv-skill-group">
+              <h5>PHP &amp; Database Engineering</h5>
+              <p>Core PHP (OOP), MySQL, AJAX / JSON, RESTful APIs</p>
+            </div>
+            <div class="cv-skill-group">
+              <h5>Frontend Web Technologies</h5>
+              <p>HTML5, CSS3, JavaScript, jQuery, Bootstrap, Responsive Design</p>
+            </div>
+            <div class="cv-skill-group">
+              <h5>AI Development &amp; Tools</h5>
+              <p>AI-Assisted Development, Prompt Engineering, Git &amp; GitHub, cPanel &amp; Hosting</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Section: Experience -->
+        <div class="cv-section">
+          <h4 class="cv-section-title"><i class="fa-solid fa-briefcase"></i> Work Experience</h4>
+
+          <!-- Experience Item 1: Repute Infosystem -->
+          <div class="cv-item">
+            <div class="cv-item-header">
+              <span class="cv-item-title">PHP &amp; WordPress Developer</span>
+              <span class="cv-item-date">1.5+ Years &bull; Present</span>
+            </div>
+            <div class="cv-item-org">Repute Infosystem, Rajkot, Gujarat</div>
+            <ul class="cv-bullets">
+              <li>Developed, customized, and maintained commercial WordPress plugins including
+                <strong>BookingPress</strong> (Appointment &amp; Booking Management Plugin), <strong>ARForms</strong>
+                (Advanced WordPress Form Builder Plugin), and their multiple add-ons.
+              </li>
+              <li>Built and maintained appointment scheduling workflows, dynamic form fields, conditional logic,
+                multi-step forms, and custom WordPress hooks &amp; filters.</li>
+              <li>Implemented payment gateway integrations, AJAX handlers, REST API integrations, and MySQL database
+                operations in Core PHP.</li>
+              <li>Performed QA testing, bug fixing, and plugin compatibility verification across releases.</li>
+            </ul>
+          </div>
+
+          <!-- Experience Item 2: Freelance -->
+          <div class="cv-item">
+            <div class="cv-item-header">
+              <span class="cv-item-title">Freelance Web Developer</span>
+              <span class="cv-item-date">2022</span>
+            </div>
+            <div class="cv-item-org">Independent Clients</div>
+            <ul class="cv-bullets">
+              <li>Built responsive websites and custom web pages using WordPress, Core PHP, HTML5, CSS3, Bootstrap,
+                JavaScript, jQuery, and MySQL tailored to client requirements.</li>
+            </ul>
+          </div>
+
+          <!-- Experience Item 3: Shantiniketan School -->
+          <div class="cv-item">
+            <div class="cv-item-header">
+              <span class="cv-item-title">Computer Operator &amp; IT Instructor</span>
+              <span class="cv-item-date">2022 &ndash; 2023 (1 Year)</span>
+            </div>
+            <div class="cv-item-org">Shantiniketan School</div>
+            <ul class="cv-bullets">
+              <li>Managed institutional IT operations, student lab computing infrastructure, and administrative data
+                records.</li>
+              <li>Provided foundational programming and digital literacy guidance to students.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Section: Education -->
+        <div class="cv-section">
+          <h4 class="cv-section-title"><i class="fa-solid fa-graduation-cap"></i> Education</h4>
+          <div class="cv-item">
+            <div class="cv-item-header">
+              <span class="cv-item-title">Master of Computer Applications (MCA)</span>
+              <span class="cv-item-date">2023 &ndash; 2025</span>
+            </div>
+            <div class="cv-item-org">Atmiya University, Rajkot, Gujarat</div>
+            <p class="cv-item-desc">
+              Post-graduate degree in software engineering, algorithms, database management, cloud computing
+              fundamentals, and application development.
+            </p>
+          </div>
+
+          <div class="cv-item">
+            <div class="cv-item-header">
+              <span class="cv-item-title">Bachelor of Computer Applications (BCA)</span>
+              <span class="cv-item-date">2020 &ndash; 2023</span>
+            </div>
+            <div class="cv-item-org">Saurashtra University, Rajkot, Gujarat</div>
+            <p class="cv-item-desc">
+              Built a solid theoretical and practical foundation in computer science (Core Programming, DBMS, Web
+              Development, OOP Principles).
+            </p>
+          </div>
+        </div>
+
+        <!-- Section: Certifications, Hackathons & Webinars -->
+        <div class="cv-section" style="margin-bottom: 0;">
+          <h4 class="cv-section-title"><i class="fa-solid fa-award"></i> Achievements, Certifications &amp; Continuous
+            Learning</h4>
+          <div class="cv-cert-list">
+            <div class="cv-cert-row">
+              <strong>Hackathons &amp; Workshops (3):</strong>
+              CODE CARNIVAL 48-Hour Hackathon &bull; Advanced Workshop on Docker (2-Day Intensive) &bull;
+              International Workshop on Current Programming Trends.
+            </div>
+            <div class="cv-cert-row">
+              <strong>Verified Technical Courses (9 &bull; 3 Mos Each):</strong>
+              PHP &amp; Web Programming &bull; MERN Stack Fundamentals &bull; Data Structures &amp; Algorithms in Java
+              &bull; Angular (Advanced Level) &bull; Python for Data Science &bull; R Programming for Analytics &bull;
+              Cyber Security Threats &bull; Network Security Principles &bull; ChatGPT &amp; AI for Coders.
+            </div>
+            <div class="cv-cert-row">
+              <strong>Industry Technical Webinars (7):</strong>
+              Cloud Computing Trends &amp; Cloud Native &bull; Future of Full-Stack Development &bull; Live Project
+              Training &amp; Documentation &bull; Preparing for Cyber Security Trends &bull; Modern Android App
+              Development &bull; Creating Mobile Apps with Flutter &bull; Career Strategies in Digital Marketing.
+            </div>
+          </div>
+        </div>
       </div>
     </div>
+  </div>
 
-    <script>
-        function openModal(imgElement) {
-    const modal = document.getElementById("modal");
-    const modalImage = document.getElementById("modal-image");
-    modal.style.display = "flex";
-    modalImage.src = imgElement.src; // Set the modal image source
-}
+  <!-- ===================================================================
+         CERTIFICATE LIGHTBOX MODAL
+         =================================================================== -->
+  <div id="lightbox-modal" class="lightbox-modal" role="dialog" aria-modal="true"
+    aria-label="Certificate Image Lightbox">
+    <div class="lightbox-content">
+      <button id="lightbox-close" class="lightbox-close" aria-label="Close Lightbox">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <div class="lightbox-img-wrapper">
+        <img id="lightbox-img" src="" alt="Enlarged Certificate View" />
+      </div>
+      <div class="lightbox-caption">
+        <h4 id="lightbox-title" class="lightbox-title"></h4>
+        <span id="lightbox-subtitle" class="lightbox-subtitle"></span>
+      </div>
+    </div>
+  </div>
 
-function closeModal() {
-    document.getElementById("modal").style.display = "none";
-}
+  <!-- ===================================================================
+         MODERN THEME & ACCENT SETTINGS CONTROLLER
+         =================================================================== -->
+  <div class="theme-settings-widget" id="theme-settings-widget">
+    <!-- Floating Circular Trigger Button -->
+    <button class="settings-trigger-btn" id="settings-trigger-btn" aria-label="Open Theme Customizer"
+      title="Customize Theme">
+      <i class="fa-solid fa-palette"></i>
+    </button>
 
-    </script>
-    <!-- ===== Style Switcher End ===== -->
-    <!-- ===== JS Files ===== -->
-    <script
-      src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.0.12/typed.min.js"
-      referrerpolicy="no-referrer"></script>
-    <script src="js/script.js"></script>
-    <script src="js/style-switcher.js"></script>
-  </body>
+    <!-- Settings Dropdown / Popover Card -->
+    <div class="settings-panel" id="settings-panel">
+      <div class="settings-panel-header">
+        <div class="settings-panel-title">
+          <i class="fa-solid fa-sliders"></i>
+          <span>Theme Settings</span>
+        </div>
+        <button class="settings-close-btn" id="settings-close-btn" aria-label="Close Settings">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <div class="settings-group">
+        <span class="settings-label">Appearance Mode</span>
+        <div class="theme-mode-switch">
+          <button class="mode-tab active" data-mode="dark" id="mode-dark-btn" title="Dark Theme">
+            <i class="fa-solid fa-moon"></i>
+            <span>Dark</span>
+          </button>
+          <button class="mode-tab" data-mode="light" id="mode-light-btn" title="Light Theme">
+            <i class="fa-solid fa-sun"></i>
+            <span>Light</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="settings-group">
+        <span class="settings-label">Accent Color</span>
+        <div class="accent-palette-grid">
+          <button class="accent-swatch swatch-indigo active" data-color="indigo" title="Electric Indigo">
+            <span class="swatch-color" style="background: #6366f1;"></span>
+            <i class="fa-solid fa-check"></i>
+          </button>
+          <button class="accent-swatch swatch-cyan" data-color="cyan" title="Cyber Cyan">
+            <span class="swatch-color" style="background: #06b6d4;"></span>
+            <i class="fa-solid fa-check"></i>
+          </button>
+          <button class="accent-swatch swatch-emerald" data-color="emerald" title="Neon Emerald">
+            <span class="swatch-color" style="background: #10b981;"></span>
+            <i class="fa-solid fa-check"></i>
+          </button>
+          <button class="accent-swatch swatch-amber" data-color="amber" title="Amber Sun">
+            <span class="swatch-color" style="background: #f59e0b;"></span>
+            <i class="fa-solid fa-check"></i>
+          </button>
+          <button class="accent-swatch swatch-rose" data-color="rose" title="Vibrant Rose">
+            <span class="swatch-color" style="background: #f43f5e;"></span>
+            <i class="fa-solid fa-check"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================
+         TOAST NOTIFICATION
+         =================================================================== -->
+  <div id="toast-msg" class="toast-msg" role="status" aria-live="polite">
+    <i class="fa-solid fa-circle-check"></i>
+    <span id="toast-text">Action successful</span>
+  </div>
+
+  <!-- ===================================================================
+         SCRIPTS
+         =================================================================== -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.0.12/typed.min.js"></script>
+  <script src="js/script.js"></script>
+  <script src="js/style-switcher.js"></script>
+</body>
+
 </html>
